@@ -1,4 +1,4 @@
-const CACHE='finprado-v8';
+const CACHE='finprado-v9';
 const ASSETS=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest'];
 
 self.addEventListener('install',event=>{
