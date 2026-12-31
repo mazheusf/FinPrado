@@ -31,3 +31,5 @@ button{touch-action:manipulation}
 .toast{bottom:calc(18px + env(safe-area-inset-bottom));max-width:calc(100vw - 32px);text-align:center}
 @media(min-width:600px){.app-shell{max-width:760px;padding-left:22px;padding-right:22px}.modal-backdrop{padding:15px;place-items:center}.modal{width:min(100%,480px);border-radius:20px;max-height:90vh;padding:22px}.modal-actions{position:static;padding-top:0}}
 @media(max-width:360px){.app-shell{padding-left:14px;padding-right:14px}.summary-card{padding:12px 9px}.item{gap:7px}.item-icon{width:30px;height:30px}.item-actions .icon-button{width:27px}}
+
+.app-footer{display:flex;flex-direction:column;gap:12px;align-items:flex-start}.backup-actions{display:flex;gap:8px;flex-wrap:wrap}.backup-button{border:1px solid #dce1e8;background:#fff;color:#020838;border-radius:9px;padding:9px 12px;font-size:11px;font-weight:650;min-height:38px}.backup-button:active{background:#eef1f6}
